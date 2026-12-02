@@ -1,4 +1,2 @@
-print("Welcome to Dashboard")
-print("This is my first feature branch")
-print("This is my second feature branch")
-print("This is my third feature branch")
+print("Welcome to Main Dashboard")
+print("Version 1 - Main Branch")
